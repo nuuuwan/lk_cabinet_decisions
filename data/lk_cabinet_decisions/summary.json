@@ -2,15 +2,15 @@
   "doc_class_label": "lk_cabinet_decisions",
   "doc_class_emoji": "\ud83c\udfdb\ufe0f",
   "doc_class_description": "A Sri Lanka Cabinet Decision is an official policy or action agreed by the Cabinet of Ministers, shaping governance, law, and national development in the country.",
-  "time_updated": "2026-12-11 06:48:26",
-  "n_docs": 11245,
+  "time_updated": "2026-12-11 18:40:10",
+  "n_docs": 11262,
   "n_docs_with_pdfs": 0,
   "n_docs_with_text": 10385,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2010-09-27",
-  "date_str_max": "2026-11-30",
-  "dataset_size": 144257944,
+  "date_str_max": "2026-12-07",
+  "dataset_size": 144037797,
   "url_source_list": [
     "https://www.cabinetoffice.gov.lk"
   ],
@@ -22,13 +22,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_cabinet_decisions",
-    "doc_id": "2026-11-30-009-en",
-    "num": "9",
-    "date_str": "2026-11-30",
-    "description": "Submission of Orders published under the Special Commodity Levy Act, No.48 of 2007, to Parliament",
-    "url_metadata": "https://www.cabinetoffice.gov.lk/cab/index.php?option=com_content&view=article&id=16&Itemid=49&lang=en&dID=14367",
+    "doc_id": "2026-12-07-017-en",
+    "num": "17",
+    "date_str": "2026-12-07",
+    "description": "Establishment of a 'Clean Colombo' High Level Committee and Six Colombo Municipal Council Administrative District Working Committees",
+    "url_metadata": "https://www.cabinetoffice.gov.lk/cab/index.php?option=com_content&view=article&id=16&Itemid=49&lang=en&dID=14393",
     "lang": "en",
-    "decision_details_title": "Press briefing of Cabinet Decision taken on 2026-11-30 (Subject to Confirmation at the next Meeting)",
-    "decision_details_body": "- The Cabinet approved the proposal made by the President, in his capacity as the Minister of Finance, Planning and Economic Development, to submit the following Orders published through the Gazette Extraordinary Notifications as per the provisions of the Special Commodity Levy Act No. 48 of 2007 to Parliament for approval:The Order published through the Gazette Extraordinary Notification No.2513/02 dated 2026-11-02, which removes the Special Commodity Levy of Rs. 65/- per kilogram applicable for the importation of rice varieties classified under Combined Classification Codes 1006.30.19 (other -Raw Rice) and 1006.30.29 (Other -Parboiled Rice), effective from 2026-11-03, as per the approval received at the Cabinet meeting held on   2026-10-12.\u00a0The Order published through the Gazette Extraordinary Notification No.2514/31 dated 2026-11-12, issued in line with the Budget proposals 2027, to reduce the Special Commodity Levy on imported sprats, Maldive fish and substitutes thereof, dried chilies (neither crushed nor ground), dried chilies (crushed or ground), and other dried chilies (crushed or ground), and to increase the Special Commodity Levy on imported sugar."
+    "decision_details_title": "Press briefing of Cabinet Decision taken on 2026-12-07 (Subject to Confirmation at the next Meeting)",
+    "decision_details_body": "- A programme called 'Clean Colombo' has been planned to be implemented to transform the Colombo city into a clean, beautiful, hospitable and well-managed city that will attract tourists and investment, support economic growth, provide a healthy, safe, accessible and pleasant urban environment for residents. The proposed structure under the said programme will provide a platform for strategic guidance, coordination, collective oversight and resolution of issues requiring senior level attention among various entities. Accordingly, the proposal made by the Hon. President to establish the 'Clean Colombo' High Level Committee under the chairmanship of the Hon. President and with the following composition and to establish 06 District Working Committees in accordance with the 06 Administrative Districts of the Colombo Municipal Council, was approved by the Cabinet:Minister of Transport, Highways and Urban DevelopmentMinister of Public Administration, Provincial Councils and Local GovernmentGovernor of the Western ProvinceSecretary, Ministry of EnergySecretary, Ministry of EnvironmentChief Secretary, Western ProvinceMayor, Colombo Municipal CouncilDeputy Mayor, Colombo Municipal CouncilMunicipal Commissioner, Colombo Municipal CouncilChairman, Urban Development AuthorityChairman, Road Development AuthorityChairman, Sri Lanka Land Reclamation and Development CorporationChairman, National Water Supply and Drainage BoardChairman, Electricity Distribution Lanka (Private) Limited"
   }
 }
