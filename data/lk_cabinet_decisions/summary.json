@@ -2,15 +2,15 @@
   "doc_class_label": "lk_cabinet_decisions",
   "doc_class_emoji": "\ud83c\udfdb\ufe0f",
   "doc_class_description": "A Sri Lanka Cabinet Decision is an official policy or action agreed by the Cabinet of Ministers, shaping governance, law, and national development in the country.",
-  "time_updated": "2026-12-17 06:39:05",
-  "n_docs": 11262,
+  "time_updated": "2026-12-17 18:39:23",
+  "n_docs": 11278,
   "n_docs_with_pdfs": 0,
   "n_docs_with_text": 10385,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2010-09-27",
-  "date_str_max": "2026-12-07",
-  "dataset_size": 144384456,
+  "date_str_max": "2026-12-14",
+  "dataset_size": 144440576,
   "url_source_list": [
     "https://www.cabinetoffice.gov.lk"
   ],
@@ -22,13 +22,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_cabinet_decisions",
-    "doc_id": "2026-12-07-017-en",
-    "num": "17",
-    "date_str": "2026-12-07",
-    "description": "Establishment of a 'Clean Colombo' High Level Committee and Six Colombo Municipal Council Administrative District Working Committees",
-    "url_metadata": "https://www.cabinetoffice.gov.lk/cab/index.php?option=com_content&view=article&id=16&Itemid=49&lang=en&dID=14393",
+    "doc_id": "2026-12-14-016-en",
+    "num": "16",
+    "date_str": "2026-12-14",
+    "description": "Procurement for the supply of 33,000 vials of Tenecteplase Injection in                  40mg vial",
+    "url_metadata": "https://www.cabinetoffice.gov.lk/cab/index.php?option=com_content&view=article&id=16&Itemid=49&lang=en&dID=14409",
     "lang": "en",
-    "decision_details_title": "Press briefing of Cabinet Decision taken on 2026-12-07 (Subject to Confirmation at the next Meeting)",
-    "decision_details_body": "- A programme called 'Clean Colombo' has been planned to be implemented to transform the Colombo city into a clean, beautiful, hospitable and well-managed city that will attract tourists and investment, support economic growth, provide a healthy, safe, accessible and pleasant urban environment for residents. The proposed structure under the said programme will provide a platform for strategic guidance, coordination, collective oversight and resolution of issues requiring senior level attention among various entities. Accordingly, the proposal made by the Hon. President to establish the 'Clean Colombo' High Level Committee under the chairmanship of the Hon. President and with the following composition and to establish 06 District Working Committees in accordance with the 06 Administrative Districts of the Colombo Municipal Council, was approved by the Cabinet:Minister of Transport, Highways and Urban DevelopmentMinister of Public Administration, Provincial Councils and Local GovernmentGovernor of the Western ProvinceSecretary, Ministry of EnergySecretary, Ministry of EnvironmentChief Secretary, Western ProvinceMayor, Colombo Municipal CouncilDeputy Mayor, Colombo Municipal CouncilMunicipal Commissioner, Colombo Municipal CouncilChairman, Urban Development AuthorityChairman, Road Development AuthorityChairman, Sri Lanka Land Reclamation and Development CorporationChairman, National Water Supply and Drainage BoardChairman, Electricity Distribution Lanka (Private) Limited"
+    "decision_details_title": "Press briefing of Cabinet Decision taken on 2026-12-14 (Subject to Confirmation at the next Meeting)",
+    "decision_details_body": "- Bids have been invited following the international competitive bidding method for the procurement of 33,000 vials of Tenecteplase injection in 40mg vial which is administered to patients suffering from heart attacks. Three (03) bids have been received for the same. Based on the recommendation of the Standing High Level Procurement Committee following the evaluation of the said bids, the proposal made by the Minister of Health and Mass Media to award the said procurement to M/s Emcure Pharmaceuticals Ltd., India (Manufacturer: Gennova Biopharmaceuticals Limited, India), the substantially responsive lowest bidder, for a sum of USD 7.95 million, inclusive of total cost and freight charges, was approved by the Cabinet."
   }
 }
