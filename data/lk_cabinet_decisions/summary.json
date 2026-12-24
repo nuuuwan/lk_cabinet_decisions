@@ -2,33 +2,33 @@
   "doc_class_label": "lk_cabinet_decisions",
   "doc_class_emoji": "\ud83c\udfdb\ufe0f",
   "doc_class_description": "A Sri Lanka Cabinet Decision is an official policy or action agreed by the Cabinet of Ministers, shaping governance, law, and national development in the country.",
-  "time_updated": "2026-12-24 06:39:16",
-  "n_docs": 11278,
+  "time_updated": "2026-12-24 18:39:24",
+  "n_docs": 11293,
   "n_docs_with_pdfs": 0,
   "n_docs_with_text": 10385,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2010-09-27",
-  "date_str_max": "2026-12-14",
-  "dataset_size": 144494389,
+  "date_str_max": "2026-12-21",
+  "dataset_size": 144545142,
   "url_source_list": [
     "https://www.cabinetoffice.gov.lk"
   ],
   "url_data": "https://github.com/nuuuwan/lk_cabinet_decisions/tree/data/data/lk_cabinet_decisions",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_cabinet_decisions/refs/heads/data/data/lk_cabinet_decisions/docs_by_year_and_lang.png",
   "langs": [
-    "en",
-    "si"
+    "si",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_cabinet_decisions",
-    "doc_id": "2026-12-14-016-en",
-    "num": "16",
-    "date_str": "2026-12-14",
-    "description": "Procurement for the supply of 33,000 vials of Tenecteplase Injection in                  40mg vial",
-    "url_metadata": "https://www.cabinetoffice.gov.lk/cab/index.php?option=com_content&view=article&id=16&Itemid=49&lang=en&dID=14409",
+    "doc_id": "2026-12-21-015-en",
+    "num": "15",
+    "date_str": "2026-12-21",
+    "description": "Establishment of the \u201cNational Commission for Transport Safety\u201d",
+    "url_metadata": "https://www.cabinetoffice.gov.lk/cab/index.php?option=com_content&view=article&id=16&Itemid=49&lang=en&dID=14424",
     "lang": "en",
-    "decision_details_title": "Press briefing of Cabinet Decision taken on 2026-12-14 (Subject to Confirmation at the next Meeting)",
-    "decision_details_body": "- Bids have been invited following the international competitive bidding method for the procurement of 33,000 vials of Tenecteplase injection in 40mg vial which is administered to patients suffering from heart attacks. Three (03) bids have been received for the same. Based on the recommendation of the Standing High Level Procurement Committee following the evaluation of the said bids, the proposal made by the Minister of Health and Mass Media to award the said procurement to M/s Emcure Pharmaceuticals Ltd., India (Manufacturer: Gennova Biopharmaceuticals Limited, India), the substantially responsive lowest bidder, for a sum of USD 7.95 million, inclusive of total cost and freight charges, was approved by the Cabinet."
+    "decision_details_title": "Press briefing of Cabinet Decision taken on 2026-12-21 (Subject to Confirmation at the next Meeting)",
+    "decision_details_body": "- Taking into account that the National Council for Road Safety, which works towards road safety, faces legal limitations and lacks sufficient powers to carry out its functions, the Cabinet has previously granted approval to draft a Bill to establish it in the name of \u2018National Commission for Transport Safety\u2019 as an independent body vested with broad powers including direct accountability and legal authority towards road safety. Further, in parallel with this initiative, the Cabinet has also granted approval to repeal sections 213A and 213B of the Motor Traffic (Amendment) Act No.5 of 1988 under which the National Council for Road Safety and the Road Safety Fund were established. Accordingly, the proposal made by the Minister of Transport, Highways and Urban Development to publish the Commission for National Transport Safety Bill and the Motor Traffic (Amendment) Bill prepared by the Legal Draftsman, in the Government Gazette and thereafter to present the said Bills in Parliament for approval, was approved by the Cabinet."
   }
 }
